@@ -1,4 +1,4 @@
-name: Deploy React + Vite to Github Pages
+name: Deploy React + Vite to Github Pages test
 
 on:
     workflow_dispatch:
